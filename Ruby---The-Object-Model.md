@@ -2,9 +2,9 @@
 # Instance variable
 Getting the list of instance variable by calling **Object#instance_variables()**
 `
-`    class Sqllite`
-`    def sql_method`
-`    @v =1`
+`    class Sqllite  `
+`    def sql_method  `
+`    @v =1  `
     end
     end
     p obj = Sqllite.new
