@@ -7,7 +7,7 @@ Getting the list of instance variable by calling **Object#instance_variables()**
  
    `  def sql_method  `
 
-   `@v =1  `
+   `  @v =1  `
 
 
     `  end  `
