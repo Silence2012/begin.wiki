@@ -1,4 +1,7 @@
-# What's an object
+#  Object and Class
+    What's an object? It's just a bunch of instance variables, plus a link to a class. The object's methods don't live in   the object--they live in the object's class, where they are called the instance method of the class.
+    What's a class? It's also an object( an instance of Class) and a bunch of instance methods, plus a link to a superclass. Class is a subclass of Module, so class is also a module.
+
 # Instance variable
 Getting the list of instance variable by calling **Object#instance_variables()**
 
@@ -31,4 +34,5 @@ an object's instance variable lives in the object itself, and an object's method
     p Object.superclass
     p Module.superclass
     p BasicObject.superclass
+# Constants
 
