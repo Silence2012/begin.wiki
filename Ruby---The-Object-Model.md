@@ -1,31 +1,27 @@
 # What's an object
 # Instance variable
 Getting the list of instance variable by calling **Object#instance_variables()**
-`
 
 
- class Sqllite 
-
-
+ `class Sqllite `
  
-   def sql_method  
+   `def sql_method  `
 
-   @v =1  
-
-
-    end
+   `@v =1  `
 
 
-    end
+    `end`
 
 
-    p obj = Sqllite.new
+    `end`
 
 
-    p obj.instance_variables
+    `p obj = Sqllite.new`
 
 
-`
+    `p obj.instance_variables`
+
+
 if do not call the sql_method, the obj can not get the value of the instance variable @v.
 # Mehods
 We can get a list of an object's methods by calling **Object#methods()**. Most of the object inherit many methods from the **Object**
