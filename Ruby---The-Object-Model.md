@@ -29,4 +29,8 @@ Use Array#grep() to show the sql_method from obj's method list.
 `p obj.methods.grep(/sql/)`
 # Summary
 an object's instance variable lives in the object itself, and an object's methods live in the object's class.
+## Classes Revisited
+    Classes themselves are nothing but objects
+    instance of a class called **Class**
+    the methods of a class are the instance methods of Class
 
