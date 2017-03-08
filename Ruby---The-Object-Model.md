@@ -2,13 +2,13 @@
 # Instance variable
 Getting the list of instance variable by calling **Object#instance_variables()**
 `
-class Sqllite
-def sql_method
-@v =1
-end
-end
-p obj = Sqllite.new
-p obj.instance_variables
+    class Sqllite
+    def sql_method
+    @v =1
+    end
+    end
+    p obj = Sqllite.new
+    p obj.instance_variables
 `
 if do not call the sql_method, the obj can not get the value of the instance variable @v.
 # Mehods
