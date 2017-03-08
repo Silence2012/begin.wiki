@@ -8,11 +8,7 @@ Getting the list of instance variable by calling **Object#instance_variables()**
             @v =1  
         end  
      end  
-
-
      p obj = Sqllite.new  
-
-
      p obj.instance_variables  
 
 
