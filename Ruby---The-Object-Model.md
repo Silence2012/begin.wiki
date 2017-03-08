@@ -24,3 +24,11 @@ an object's instance variable lives in the object itself, and an object's method
     instance of a class called **Class**
     the methods of a class are the instance methods of Class
 
+    p Class.instance_methods(false)
+
+    p String.superclass
+    p Class.superclass
+    p Object.superclass
+    p Module.superclass
+    p BasicObject.superclass
+
